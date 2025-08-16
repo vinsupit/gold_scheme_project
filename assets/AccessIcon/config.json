@@ -1,0 +1,30 @@
+{
+  "name": "AccessIcon",
+  "css_prefix_text": "",
+  "css_use_suffix": false,
+  "hinting": true,
+  "units_per_em": 1000,
+  "ascent": 850,
+  "glyphs": [
+    {
+      "uid": "f2aa28a2548ed3d2be718d087b65ee21",
+      "css": "key",
+      "code": 59392,
+      "src": "fontawesome"
+    },
+    {
+      "uid": "859dfe40d2f6dcd3db51bd2103a028ed",
+      "css": "user-profile-check",
+      "code": 59392,
+      "src": "custom_icons",
+      "selected": false,
+      "svg": {
+        "path": "M100 900L100 750C100 667.1 167.2 600 250 600H550M675 725L725 775 900 600M600 250C600 332.8 532.8 400 450 400 367.2 400 300 332.8 300 250 300 167.2 367.2 100 450 100 532.8 100 600 167.2 600 250Z",
+        "width": 1000
+      },
+      "search": [
+        "user-profile-check"
+      ]
+    }
+  ]
+}

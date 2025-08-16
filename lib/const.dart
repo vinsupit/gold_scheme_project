@@ -1,0 +1,1 @@
+const String baseUrl = 'https://jewellery.vinsuppos.com/api';
